@@ -5,12 +5,13 @@ import { CategoriaComponent } from './inventario/components/categoria/categoria.
 import { LayoutComponent } from './layout/layout.component';
 import { LoginComponent } from '../auth/components/login/login.component';
 import { RegisterComponent } from '../auth/components/register/register.component';
+import { AppLayoutComponent } from './layout/app.layout.component';
 
 const routes: Routes = [
 
   {
     path:"",
-    component:LayoutComponent,
+    component:AppLayoutComponent,
     children:[
       {
        path:"perfil",
